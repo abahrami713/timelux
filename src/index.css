@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", sans-serif;
+  --font-display: "Playfair Display", "Times New Roman", serif;
+  
+  --color-gold-50: #faf7ef;
+  --color-gold-100: #f4ecd6;
+  --color-gold-200: #e9dbad;
+  --color-gold-300: #dcbe7c;
+  --color-gold-400: #cf9f4d;
+  --color-gold-500: #c5822d; /* Primary Gold Accents */
+  --color-gold-600: #ab6623;
+  --color-gold-700: #8c4c1e;
+  --color-gold-800: #713c1b;
+  --color-gold-900: #5c3218;
+
+  --color-dark-deep: #070707;
+  --color-dark-matte: #121212;
+  --color-dark-card: #1a1a1c;
+  --color-dark-border: #2a2a2e;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-dark-deep);
+  color: #f3f4f6;
+  direction: rtl;
+  text-align: right;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5822d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e2b457;
+}
+
+/* Animations and helpers */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fdf5e6 0%, #dcbe7c 50%, #c5822d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-image: linear-gradient(to right, #cf9f4d, #c5822d, #5c3218) 1;
+}
+

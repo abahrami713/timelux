@@ -1,0 +1,8 @@
+{
+  "name": "TimeLux - Luxury Watch Store",
+  "description": "A premium, professional e-commerce wristwatch store in Tehran, Iran, styled in matte black and gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
